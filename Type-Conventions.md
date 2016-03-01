@@ -1,3 +1,7 @@
+Type conventions are Conventional's bread and butter. They allow you to enforce the style, composition and usage of types within your codebase. 
+
+All type conventions derive from `ConventionSpecification`
+
 ### Sample Usage
 
 Standard Syntax
