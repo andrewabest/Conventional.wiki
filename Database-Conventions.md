@@ -1,3 +1,7 @@
+Database conventions execute SQL on your target database which analyzes its structure and definitions, and returns information if it isn't in the shape you want it to be in.
+
+All database conventions derive from `DatabaseConventionSpecification`
+
 ### Sample Usage
 
 ```c#
