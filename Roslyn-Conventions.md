@@ -1,3 +1,7 @@
+Roslyn conventions leverage [roslyn diagnostic analyzers](https://github.com/dotnet/roslyn) to analyze the code that makes up a codebase in a syntax-tree format, as opposed to [Solution conventions](https://github.com/andrewabest/Conventional/wiki/Solution-Conventions) which work with the raw text that comprises the solution.
+
+All roslyn conventions derive from `SolutionDiagnosticAnalyzerConventionSpecification`
+
 ## To install from NuGet
 
 Roslyn conventions are available in a separate package to keep the dependency weight of Best.Conventional to a minimum. To access the Roslyn conventions, or build your own, you will need to
