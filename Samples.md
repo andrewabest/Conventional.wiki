@@ -1,0 +1,1 @@
+Not sure how to get started with Conventional? Check out [The sample repository](https://github.com/andrewabest/Conventional.Samples) which contains a bunch of real-world usage examples
