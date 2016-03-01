@@ -1,3 +1,6 @@
+## To install from NuGet
+
+    Install-Package Best.Conventional.Roslyn
 
 ### Sample Usage
 
