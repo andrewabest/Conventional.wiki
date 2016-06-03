@@ -15,3 +15,7 @@ TheDatabase
 
 - All identity columns must be named tablenameId
 - All tables must have a clustered index
+- All check constraints must be explicitly named
+- All default constraints must be explicitly named
+- All reference constraints must be explicitly named
+- All unique constraints must be explicitly named
