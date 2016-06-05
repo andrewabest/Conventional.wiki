@@ -19,3 +19,6 @@ TheDatabase
 - All default constraints must be explicitly named
 - All reference constraints must be explicitly named
 - All unique constraints must be explicitly named
+- All columns with given name must be nullable
+- All columns with given name must be non-nullable
+- All rows in table must have corresponding `enum` entry.
