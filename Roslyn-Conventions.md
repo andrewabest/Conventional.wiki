@@ -33,3 +33,4 @@ ThisCodebase
 ### Supplied Roslyn Conventions
 
 - If and Else must have braces
+- Using statements must not be nested
