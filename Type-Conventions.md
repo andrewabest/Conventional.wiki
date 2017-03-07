@@ -33,6 +33,7 @@ new[] { typeof(MyType), typeof(MyOtherType) }
 
 ### Supplied Type Conventions
 
+- Properties must be public
 - Properties must have public getters
 - Properties must have public setters
 - Properties must have protected setters
