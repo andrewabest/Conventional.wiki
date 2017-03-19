@@ -20,10 +20,18 @@ typeof(MyType)
     .WithFailureAssertion(Assert.Fail);
 ```
 
-Pattern matched
+Pattern matched single assembly
 ```c#
 TheAssembly
 	.WithNameMatching("MySolution.MyProject")
+	.MustConformTo(Convention.MustNotReferenceDllsFromBinOrObjDirectories)
+    .WithFailureAssertion(Assert.Fail);
+```
+
+Pattern matched multiple assemblies
+```c#
+AllAssemblies
+	.WithNamesMatching("*")
 	.MustConformTo(Convention.MustNotReferenceDllsFromBinOrObjDirectories)
     .WithFailureAssertion(Assert.Fail);
 ```
