@@ -45,6 +45,7 @@ new[] { typeof(MyType), typeof(MyOtherType) }
 - Must have a default non-public constructor
 - Must have appropriate constructors
 - Must have attribute
+- Properties of type must have attribute
 - Must not take a dependency on
 - Must not have a property of type
 - Requires a corresponding implementation of (T)
