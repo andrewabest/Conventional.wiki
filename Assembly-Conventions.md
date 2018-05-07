@@ -24,7 +24,7 @@ Pattern matched single assembly
 ```c#
 TheAssembly
 	.WithNameMatching("MySolution.MyProject")
-	.MustConformTo(Convention.MustNotReferenceDllsFromBinOrObjDirectories)
+	.MustConformTo(Convention.MustNotReferenceDllsFromTransientOrSdkDirectories)
     .WithFailureAssertion(Assert.Fail);
 ```
 
@@ -32,12 +32,12 @@ Pattern matched multiple assemblies
 ```c#
 AllAssemblies
 	.WithNamesMatching("*")
-	.MustConformTo(Convention.MustNotReferenceDllsFromBinOrObjDirectories)
+	.MustConformTo(Convention.MustNotReferenceDllsFromTransientOrSdkDirectories)
     .WithFailureAssertion(Assert.Fail);
 ```
 
 ### Supplied Assembly Conventions
 
-- Must not reference dlls from bin or obj directories
+- Must not reference dlls from transient or sdk directories
 - Must have all files be embedded resources
 - Must include all matching files in folder
