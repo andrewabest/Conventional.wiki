@@ -16,7 +16,7 @@ Strongly typed
 ```c#
 typeof(MyType)
 	.Assembly
-	.MustConformTo(Convention.MustNotReferenceDllsFromBinOrObjDirectories)
+	.MustConformTo(Convention.MustNotReferenceDllsFromTransientOrSdkDirectories)
     .WithFailureAssertion(Assert.Fail);
 ```
 
