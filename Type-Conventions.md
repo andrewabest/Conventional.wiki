@@ -45,25 +45,22 @@ new[] { typeof(MyType), typeof(MyOtherType) }
 - Must have a default non-public constructor
 - Must have appropriate constructors
 - Must have attribute
+- Must have corresponding Enum
 - Properties of type must have attribute
 - Must not take a dependency on
 - Must not have a property of type
 - Requires a corresponding implementation of (T)
 - Enumerable properties must be eager loaded
-- Collection properties must be immutable
-- All properties must be immutable
+- Collection properties must not have setters
 - Must not resolve current time via DateTime
 - Must not use DateTimeOffset.Now
 - Exceptions thrown must be derived from specified type
 - Must instantiate properties of specified type in default constructor
 - All properties must be instantiated during construction
 - Must have matching embedded resource
-
-### Supplied Type Conventions (.Net 4.5 Only)
-
 - Void methods must not be async
 - Async methods must have 'Async' suffix
-- Libraries should call Task.ConfigureAwait(false) to prevent deadlocks
+- Library code should call Task.ConfigureAwait(false) to prevent deadlocks
 
 ### Known offenders and Doomsday tests
 
