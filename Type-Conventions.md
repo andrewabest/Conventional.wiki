@@ -2,6 +2,8 @@ Type conventions are Conventional's bread and butter. They allow you to enforce 
 
 All type conventions derive from `ConventionSpecification`
 
+Type conventions that relate to members of a type only inspect declared members of the type - this is a deliberate design choice due to how reflection works in inheritance scenarios, as base class members cannot be effectively interrogated via derived types. If you wish to enforce conventions across base and derived types, you must ensure both the base and derived types are included in the set of types you are enforcing conventions across. 
+
 ### Sample Usage
 
 Standard Syntax
