@@ -6,5 +6,6 @@
  - [[Database Conventions]]
  - [[Assembly Conventions]]
  - [[Roslyn Conventions]]
+ - [[Custom Conventions]]
 3. [[Configuration]]
 4. [[Samples]]
